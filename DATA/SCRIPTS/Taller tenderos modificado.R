@@ -8,7 +8,7 @@ library(haven)   # leer archivos .dta de Stata y manejar variables labelled
 library(tidyr)   # pivotar datos (pivot_longer / pivot_wider)
 library(scales)  # formatear números como porcentaje (percent())
 
-
+tenderos <- read_dta("https://raw.githubusercontent.com/mariapaulamonroym-bit/Taller_Tenderos/main/DATA/RAW/TenderosFU03_Publica.dta")
 # ------------------------------------------------------------
 # Tarea 1: penetración de internet por CIUDAD
 # ------------------------------------------------------------
